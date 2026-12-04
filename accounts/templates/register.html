@@ -5,11 +5,11 @@
     
 </style>
 
-<div class="w-full flex justify-center">
+<div class="w-full flex justify-center px-4 py-12">
     <form 
     method="post"
 
-    class="grid border shadow rounded-lg p-10 lg:w-1/2">
+    class="grid w-full max-w-xl border shadow rounded-lg p-6 sm:p-10">
         <h1 class="text-slate-800 text-5xl mb-2 font-semibold">Register</h1>
         {% csrf_token %}
         {{form.as_p}}
@@ -19,8 +19,8 @@
         <a 
         href="{% url 'login' %}"
         class="mt-2">
-            You already have an account ? <span class="font-semibold text-slate-8000">Login</span>
-        </p>
+            You already have an account ? <span class="font-semibold text-slate-800">Login</span>
+        </a>
     </form>
 </div>
 {% endblock %}

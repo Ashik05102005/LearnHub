@@ -15,6 +15,24 @@
 
 <style>
     /* Django Form Styling */
+    /* Active Navigation Link */
+    .nav-link {
+        color: #cbd5e1;
+        padding: 9px 14px;
+        border-radius: 8px;
+        transition: all 0.2s ease;
+    }
+
+    .nav-link:hover {
+        color: #ffffff;
+        background-color: rgba(255, 255, 255, 0.1);
+    }
+
+    .nav-link.active {
+        color: #ffffff !important;
+        background-color: var(--theme-accent) !important;
+        font-weight: 600;
+    }
 
     form p {
         margin-bottom: 18px;
@@ -34,11 +52,11 @@
         display: block;
         width: 100%;
         padding: 11px 13px;
-        border: 1px solid #cbd5e1;
+        border: 1px solid var(--theme-secondary);
         border-radius: 8px;
         background-color: #fff;
         font-size: 14px;
-        color: #1e293b;
+        color: var(--theme-text);
         outline: none;
         transition: border-color 0.2s, box-shadow 0.2s;
     }
@@ -84,14 +102,197 @@
         margin: 5px 0;
         padding: 0;
         list-style: none;
-        color: #dc2626;
+        color: var(--theme-accent);
         font-size: 13px;
     }
 
     /* Required Field Indicator */
     form label.required::after {
         content: " *";
-        color: #dc2626;
+        color: var(--theme-accent);
+    }
+
+    /* LearnHub theme */
+    :root {
+        --theme-ink: #202124;
+        --theme-background: #FFFFFF;
+        --theme-accent: #D94A4A;
+        --theme-accent-hover: #B83D3D;
+        --theme-accent-soft: #FCEEEE;
+        --theme-secondary: #E9EAEC;
+        --theme-text: #292929;
+        --theme-muted: #686B70;
+    }
+
+    body.bg-slate-50 {
+        background-color: var(--theme-background) !important;
+        color: var(--theme-text) !important;
+    }
+
+    [class~="bg-white"],
+    [class~="bg-gray-50"],
+    [class~="bg-slate-50"] {
+        background-color: var(--theme-background) !important;
+    }
+
+    [class~="bg-gray-100"],
+    [class~="bg-gray-200"],
+    [class~="bg-slate-100"],
+    [class~="bg-slate-200"],
+    [class~="bg-blue-50"],
+    [class~="bg-blue-100"],
+    [class~="bg-indigo-50"],
+    [class~="bg-indigo-100"],
+    [class~="bg-purple-50"],
+    [class~="bg-purple-100"],
+    [class~="bg-green-50"],
+    [class~="bg-green-100"],
+    [class~="bg-yellow-50"],
+    [class~="bg-yellow-100"],
+    [class~="bg-orange-50"],
+    [class~="bg-orange-100"] {
+        background-color: var(--theme-secondary) !important;
+    }
+
+    [class~="bg-red-50"],
+    [class~="bg-red-100"] {
+        background-color: var(--theme-accent-soft) !important;
+    }
+
+    [class~="bg-slate-800"],
+    [class~="bg-slate-900"],
+    [class~="bg-gray-800"],
+    [class~="bg-gray-900"] {
+        background-color: var(--theme-ink) !important;
+    }
+
+    [class~="bg-blue-600"],
+    [class~="bg-indigo-600"],
+    [class~="bg-purple-600"],
+    [class~="bg-green-600"],
+    [class~="bg-red-500"],
+    [class~="bg-red-600"],
+    [class~="bg-slate-600"],
+    [class~="bg-slate-700"] {
+        background-color: var(--theme-accent) !important;
+    }
+
+    [class~="hover:bg-blue-700"]:hover,
+    [class~="hover:bg-indigo-700"]:hover,
+    [class~="hover:bg-purple-700"]:hover,
+    [class~="hover:bg-green-700"]:hover,
+    [class~="hover:bg-red-600"]:hover,
+    [class~="hover:bg-red-700"]:hover,
+    [class~="hover:bg-slate-700"]:hover {
+        background-color: var(--theme-accent-hover) !important;
+    }
+
+    [class~="hover:text-indigo-800"]:hover,
+    .group:hover [class~="group-hover:text-indigo-600"] {
+        color: var(--theme-accent) !important;
+    }
+
+    [class~="bg-gradient-to-r"] {
+        background-image: linear-gradient(to right, var(--theme-ink), var(--theme-ink)) !important;
+    }
+
+    [class~="text-white"] {
+        color: #FFFFFF !important;
+    }
+
+    [class~="text-slate-800"],
+    [class~="text-slate-900"],
+    [class~="text-gray-800"],
+    [class~="text-gray-900"],
+    [class~="text-gray-700"],
+    [class~="text-slate-700"] {
+        color: var(--theme-text) !important;
+    }
+
+    [class~="text-slate-300"] {
+        color: var(--theme-secondary) !important;
+    }
+
+    [class~="text-slate-400"],
+    [class~="text-slate-500"],
+    [class~="text-slate-600"],
+    [class~="text-gray-400"],
+    [class~="text-gray-500"],
+    [class~="text-gray-600"] {
+        color: var(--theme-muted) !important;
+    }
+
+    [class~="text-blue-100"],
+    [class~="text-blue-300"] {
+        color: var(--theme-secondary) !important;
+    }
+
+    [class~="text-blue-400"],
+    [class~="text-blue-500"],
+    [class~="text-blue-600"],
+    [class~="text-blue-700"],
+    [class~="text-indigo-500"],
+    [class~="text-indigo-600"],
+    [class~="text-indigo-700"],
+    [class~="text-indigo-800"],
+    [class~="text-red-500"],
+    [class~="text-red-600"],
+    [class~="text-red-700"] {
+        color: var(--theme-accent) !important;
+    }
+
+    [class~="text-purple-500"],
+    [class~="text-purple-600"],
+    [class~="text-green-500"],
+    [class~="text-green-600"],
+    [class~="text-green-700"],
+    [class~="text-orange-500"],
+    [class~="text-orange-600"],
+    [class~="text-yellow-500"],
+    [class~="text-yellow-700"] {
+        color: var(--theme-muted) !important;
+    }
+
+    header .text-2xl span,
+    footer .text-2xl span {
+        color: var(--theme-accent) !important;
+    }
+
+    [class~="border-gray-100"],
+    [class~="border-gray-200"],
+    [class~="border-slate-100"],
+    [class~="border-slate-200"],
+    [class~="divide-gray-100"] > :not([hidden]) ~ :not([hidden]) {
+        border-color: var(--theme-secondary) !important;
+    }
+
+    form label {
+        color: var(--theme-text);
+    }
+
+    form input:focus,
+    form textarea:focus,
+    form select:focus {
+        border-color: var(--theme-accent) !important;
+        box-shadow: 0 0 0 3px rgba(217, 74, 74, 0.15) !important;
+    }
+
+    form input[type="checkbox"],
+    form input[type="radio"] {
+        accent-color: var(--theme-accent);
+    }
+
+    form button[type="submit"] {
+        background-color: var(--theme-accent);
+        color: #FFFFFF;
+    }
+
+    form button[type="submit"]:hover {
+        background-color: var(--theme-accent-hover);
+    }
+
+    header nav form {
+        margin: 0;
     }
 
     /* Toast Animations */
@@ -186,7 +387,7 @@
 
     <!-- Navbar -->
     <header class="bg-slate-900 shadow-lg">
-        <nav class="max-w-8xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
+        <nav class="w-full max-w-7xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-4">
 
             <!-- Logo -->
             <a href="{% url 'course_list' %}"
@@ -195,57 +396,76 @@
             </a>
 
             <!-- Navigation Links -->
-            <div class="flex items-center flex-wrap gap-5 text-sm font-medium">
+            <div class="flex items-center flex-wrap gap-3 text-sm font-medium">
 
+                <!-- Courses -->
                 <a href="{% url 'course_list' %}"
-                   class="text-slate-300 hover:text-white transition">
+                class="nav-link {% if request.resolver_match.url_name == 'course_list' or request.resolver_match.url_name == 'course_details' %}active{% endif %}">
+                    <i class="fa-solid fa-book-open mr-1"></i>
                     Courses
                 </a>
 
                 {% if user.is_authenticated %}
 
+                    <!-- Dashboard -->
                     <a href="{% url 'dashboard_redirect' %}"
-                       class="text-slate-300 hover:text-white transition">
+                    class="nav-link
+                    {% if request.resolver_match.url_name == 'admin_view' or request.resolver_match.url_name == 'instructor_view' or request.resolver_match.url_name == 'student_view' %}
+                        active
+                    {% endif %}">
+                        <i class="fa-solid fa-gauge mr-1"></i>
                         Dashboard
                     </a>
 
+                    <!-- Create Course -->
                     {% if perms.courses.add_courses %}
                         <a href="{% url 'create_course' %}"
-                           class="text-slate-300 hover:text-white transition">
+                        class="nav-link {% if request.resolver_match.url_name == 'create_course' %}active{% endif %}">
+                            <i class="fa-solid fa-plus mr-1"></i>
                             Create Course
                         </a>
                     {% endif %}
 
-                    {% if 'Student' in request.user.groups.all|join:',' %}
-                        <a
-                        class="text-slate-300 hover:text-white transition"
-                        href="{% url 'my_enrollments' %}">
-                            My Enrollments
-                        </a>
+                    <!-- My Enrollments -->
+                    {% if user.groups.filter %}
+                        {% for group in user.groups.all %}
+                            {% if group.name == 'Student' %}
+                                <a href="{% url 'my_enrollments' %}"
+                                class="nav-link {% if request.resolver_match.url_name == 'my_enrollments' %}active{% endif %}">
+                                    <i class="fa-solid fa-graduation-cap mr-1"></i>
+                                    My Enrollments
+                                </a>
+                            {% endif %}
+                        {% endfor %}
                     {% endif %}
 
-                    <span class="text-blue-300">
-                        {{ user.username }}
+                    <!-- Username -->
+                    <span class="text-blue-300 px-2">
+                        <i class="fa-solid fa-user mr-1"></i>
+                        {{ user.username | title}}
                     </span>
 
+                    <!-- Logout -->
                     <form method="POST" action="{% url 'logout' %}">
                         {% csrf_token %}
-
                         <button type="submit"
-                            class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition">
+                                class="bg-red-500 hover:bg-red-600 text-white px-4 py-2 rounded-lg transition">
+                            <i class="fa-solid fa-right-from-bracket mr-1"></i>
                             Logout
                         </button>
                     </form>
 
                 {% else %}
 
+                    <!-- Login -->
                     <a href="{% url 'login' %}"
-                       class="text-slate-300 hover:text-white transition">
+                    class="nav-link {% if request.resolver_match.url_name == 'login' %}active{% endif %}">
                         Login
                     </a>
 
+                    <!-- Register -->
                     <a href="{% url 'register' %}"
-                       class="bg-blue-600 hover:bg-blue-700 text-white px-5 py-2 rounded-lg transition">
+                    class="nav-link {% if request.resolver_match.url_name == 'register' %}active{% endif %}">
                         Get Started
                     </a>
 
@@ -268,7 +488,7 @@
     <!-- Footer -->
     <footer class="bg-slate-900 text-slate-400">
 
-        <div class="max-w-8xl mx-auto px-6 py-8">
+        <div class="w-full max-w-7xl mx-auto px-6 py-8">
 
             <div class="flex flex-col md:flex-row justify-between items-center gap-5">
 

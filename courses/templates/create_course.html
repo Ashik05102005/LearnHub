@@ -1,8 +1,8 @@
 {% extends 'base.html' %}
 {% block content %}
-<div class="w-full flex justify-center">
+<div class="w-full flex justify-center px-4 py-10">
     <form 
-    class="lg:w-3/6 border p-5 rounded-xl "
+    class="w-full max-w-2xl border p-6 sm:p-8 rounded-xl "
     method="post">
         <h1 class="text-slate-700 text-4xl font-semibold mb-3">Add Course</h1>
         {% csrf_token %}
